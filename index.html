@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Crops Cultivation Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="app-header">
+        <div class="logo-container">
+            <h1>🌿 AgriGuide India</h1>
+            <p>State-wise Crop Cultivation Timeline & Essentials</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="selection-area">
+            <label for="state-select">Select a State</label>
+            <div class="select-wrapper">
+                <select id="state-select">
+                    <option value="" disabled selected>Choose a state...</option>
+                    <!-- Options populated by JS -->
+                </select>
+                <span class="focus"></span>
+            </div>
+
+            <label for="season-select" style="margin-top: 2rem;">Select Season</label>
+            <div class="select-wrapper">
+                <select id="season-select">
+                    <option value="All" selected>All Seasons</option>
+                    <option value="Kharif">Kharif (Monsoon)</option>
+                    <option value="Rabi">Rabi (Winter)</option>
+                    <option value="Zaid">Zaid (Summer)</option>
+                    <option value="Year Round">Year Round / Perennial</option>
+                </select>
+                <span class="focus"></span>
+            </div>
+        </section>
+
+        <section id="results-area" class="results-area hidden">
+            <h2 id="state-title"></h2>
+            <div id="crops-container" class="crops-grid">
+                <!-- Crop cards will be injected here -->
+            </div>
+        </section>
+
+        <div id="empty-state" class="empty-state">
+            <p>Select a state to view its major crops and cultivation details.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 AgriGuide India. Empowering Farmers.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
